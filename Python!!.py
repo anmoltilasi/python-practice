@@ -1,6 +1,9 @@
 print("Hello, World!")
 name = 'Anmol'
 age = 18
-print(f"My name is {name} and I am {age} years old.")
 print(name)
 print(age)
+a = 1999
+b = 9999
+sum = a + b
+print("Addition is:", sum)
