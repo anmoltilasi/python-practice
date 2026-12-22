@@ -7,3 +7,5 @@ a = 1999
 b = 9999
 sum = a + b
 print("Addition is:", sum)
+university = "GHRSTU"
+print("I'm enrolled in", university)
