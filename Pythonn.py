@@ -112,23 +112,60 @@
 
 # print(random.choice(encounters))
 
+# import random
+
+# her_name = "Subhashree"
+
+# encounters = [
+#     "You saw her in the canteen 👀",
+#     "She smiled 😊",
+#     "She waved BYE! 👋",
+#     "You said HELLO! 😎",
+#     "You got nervous 😂"]
+
+# print("\n💗 CANTEEN ENCOUNTER REPORT 💗")
+# print("--------------------------------")
+
+# for day in range(1, 4):
+#     event = random.choice(encounters)
+#     print(f"Day {day}: {event}")
+
+# print("--------------------------------")
+# print("Report completed! 🐍")
+
+
 import random
 
 her_name = "Subhashree"
 
-encounters = [
-    "You saw her in the canteen 👀",
-    "She smiled 😊",
-    "She waved BYE! 👋",
-    "You said HELLO! 😎",
-    "You got nervous 😂"]
+situations = [
+    "She smiled",
+    "She waved",
+    "You crossed paths",
+    "She said hello",
+    "Nothing happened"
+]
 
-print("\n💗 CANTEEN ENCOUNTER REPORT 💗")
-print("--------------------------------")
+situation = random.choice(situations)
 
-for day in range(1, 4):
-    event = random.choice(encounters)
-    print(f"Day {day}: {event}")
+print("\n💗 SUBHASHREE ENCOUNTER 💗")
+print("Situation:", situation)
+print("----------------------------")
 
-print("--------------------------------")
-print("Report completed! 🐍")
+if situation == "She smiled":
+    print("Give a friendly smile back! 😊")
+
+elif situation == "She waved":
+    print("Wave back! 👋")
+
+elif situation == "You crossed paths":
+    print("Stay natural and say hello if appropriate! 😎")
+
+elif situation == "She said hello":
+    print("Reply with a cheerful HELLO! 😁")
+
+else:
+    print("No worries! Enjoy your day. 🐍")
+
+print("----------------------------")
+print("Program completed!")
