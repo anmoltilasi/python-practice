@@ -1,72 +1,67 @@
 #Day 1 of learning Python
 
+
 print("Hello, World!")
-name = 'Anmol'
-age = 18
-print(name)
-print(age)
-a = 1999
-b = 9999
-sum = a + b
-print("Addition is:", sum)
-university = "GHRSTU"
-print("I'm enrolled in", university)
-
-
-#Day 2 of learning Python
-
-
+name = "Anmol Tilasi"
 course = "BTECH AIE"
-print("I'm studying", course)
-first = int(input("enter first : "))
-second = int(input("enter second : "))
+sem = "1st"
+hobby = "Not fu*king any shit"
+print("Name:", name)
+print("Course:", course)
+print("Semester:", sem)
+print("Hobby:", hobby)
 
-print("sum =", first + second)
 
-side = float (input("enter square side : "))
+# #Day 2 of learning Python
 
-print("area =", side * side)
 
-a = float(input("enter first : "))
-b = float(input("enter second : "))
+# first = int(input("enter first : "))
+# second = int(input("enter second : "))
+# print("sum =", first + second)
 
-print("avg =", (a+b)/2)
+# side = float (input("enter square side : "))
+# print("area =", side * side)
 
-a = int(input("enter first : "))
-b = int(input("enter second : "))
+# a = float(input("enter first : "))
+# b = float(input("enter second : "))
+# print("avg =", (a+b)/2)
 
-print(a >= b)
+# a = int(input("enter first : "))
+# b = int(input("enter second : "))
+# print(a >= b)
 
-#Day 3 of learning Python
 
-name = input("enter your name : ")
-print("length of your name is :", len(name))
+# #Day 3 of learning Python
 
-str = "python is a programming language to program"
-print(str.count("p"))
 
-mark = int(input("enter your mark : "))
-if mark < 0 or mark > 100:
-    print("Invalid mark, Please enter a mark between 0 and 100.")
-elif mark >= 75:
-    print("A+")
-elif mark >= 60:
-    print("B")
-elif mark >= 34:
-    print("C")
-    print("You need to improve!")
-else:
-    print("Fail")
-    print("Not eligible for next class")
+# name = input("enter your name : ")
+# print("length of your name is :", len(name))
 
-num = int(input("Enter a number :"))
-if num % 2 == 0:
-    print(num, "is an even number.")
-else:
-    print(num, "is an odd number.")
+# str = "python is a programming language to program"
+# print(str.count("p"))
 
-a = int(input("Enter number:"))
-if (a % 6 == 0):
-    print("Multiple of 6")
-else:
-    print("Not a multiple of 6")
+# mark = int(input("enter your mark : "))
+# if mark < 0 or mark > 100:
+#     print("Invalid mark, Please enter a mark between 0 and 100.")
+# elif mark >= 75:
+#     print("A+")
+# elif mark >= 60:
+#     print("B")
+# elif mark >= 34:
+#     print("C")
+#     print("You need to improve!")
+# else:
+#     print("Fail")
+#     print("Not eligible for next class")
+
+# num = int(input("Enter a number :"))
+# if num % 2 == 0:
+#     print(num, "is an even number.")
+# else:
+#     print(num, "is an odd number.")
+
+# a = int(input("Enter number:"))
+# if (a % 6 == 0):
+#     print("Multiple of 6")
+# else:
+#     print("Not a multiple of 6")
