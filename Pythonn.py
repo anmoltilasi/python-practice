@@ -94,78 +94,22 @@
 # list1.pop(5)
 # print(list1)
 
-# love = "SUBHASHREE"
-# print("I love her so much!💘💘💕😭😭", love)
 
-# import random
-
-# her_name = "Subhashree"
-
-# encounters = [
-#     "You saw her in the canteen!👀",
-#     "She smiled!",
-#     "She waved BYE!",
-#     "You forgot how to react!😭",
-#     "You walked away 😂"]
-# print("Today's Canteen Report ❤️")
-# print("-------------------------")
-
-# print(random.choice(encounters))
-
-# import random
-
-# her_name = "Subhashree"
-
-# encounters = [
-#     "You saw her in the canteen 👀",
-#     "She smiled 😊",
-#     "She waved BYE! 👋",
-#     "You said HELLO! 😎",
-#     "You got nervous 😂"]
-
-# print("\n💗 CANTEEN ENCOUNTER REPORT 💗")
-# print("--------------------------------")
-
-# for day in range(1, 4):
-#     event = random.choice(encounters)
-#     print(f"Day {day}: {event}")
-
-# print("--------------------------------")
-# print("Report completed! 🐍")
-
-
-import random
-
-her_name = "Subhashree"
-
-situations = [
-    "She smiled",
-    "She waved",
-    "You crossed paths",
-    "She said hello",
-    "Nothing happened"
-]
-
-situation = random.choice(situations)
-
-print("\n💗 SUBHASHREE ENCOUNTER 💗")
-print("Situation:", situation)
-print("----------------------------")
-
-if situation == "She smiled":
-    print("Give a friendly smile back! 😊")
-
-elif situation == "She waved":
-    print("Wave back! 👋")
-
-elif situation == "You crossed paths":
-    print("Stay natural and say hello if appropriate! 😎")
-
-elif situation == "She said hello":
-    print("Reply with a cheerful HELLO! 😁")
-
+Height = float(input("Enter your height in centimeters: "))
+Weight = float(input("Enter your weight in kilograms: "))
+Height = Height / 100
+BMI = Weight / (Height * Height)
+print("Your Body Mass Index is: ",BMI)
+if (BMI > 0):
+    if (BMI <= 16):
+        print("You are severely underweight.")
+    elif (BMI <= 18.5):
+        print("You are underweight.")
+    elif (BMI <= 25):
+        print("You are healthy.")
+    elif (BMI <= 30):
+        print("You are overweight.")
+    else:
+        print("You are severely overweight.")
 else:
-    print("No worries! Enjoy your day. 🐍")
-
-print("----------------------------")
-print("Program completed!")
+    print("Please enter valid details.")
